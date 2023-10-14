@@ -2,6 +2,7 @@
 
 In this page we will explain how to log in into your existing account.
 
+> :bulb: **Tip:** you can skip logging in or creating an account and just continue as a visitor, for more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in)
 
 ***
 
