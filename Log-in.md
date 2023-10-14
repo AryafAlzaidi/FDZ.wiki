@@ -4,6 +4,8 @@
 > :warning: **Warning:** First you must have an account in FDZ app, if you do not have an account [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account) to see how to create an account.
 
 
+***
+
 ## Log in page
 <p> This is the page that will appear when you go to log in<p>
 
