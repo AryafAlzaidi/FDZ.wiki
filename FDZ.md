@@ -5,7 +5,7 @@ Are you tired of spending hours searching for the perfect place to eat? Well, lo
 ***
 Introducing our new app **"FDZ"** . The app that uses Natural language processing & Machine learning to analyze the written and spoken Arabic language to recommend you the perfect restaurants and cafes in the Middle East 🌍. 
 
-<p> It provides suggestions based on the your favorite restaurants, weather and yearly occasions.
+<p> It provides suggestions based on the weather, yearly occasions and your favorite restaurants ! .
 
 ***
 
