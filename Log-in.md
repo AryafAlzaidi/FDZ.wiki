@@ -1,13 +1,12 @@
 # How to log in to FDZ:
 
-<p> First you must have an account in FDZ app, if you do not have an account [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account) to see how to create an account. <p>
+First you must have an account in FDZ app, if you do not have an account [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account) to see how to create an account.
+
 
 ## Log in page
 <p> This is the page that will apear when you go to log in<p>
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0424.jpeg" width="400" height="500">
-
-
 
 1. In the field "البريد الالكتروني" type your email. 
 2. In the field "كلمة المرور" type vour Password.
