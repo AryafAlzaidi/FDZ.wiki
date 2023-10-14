@@ -8,8 +8,5 @@ Introducing our new app **"FDZ"** . The app that uses Natural language processin
 <p> It provides suggestions based on the your favorite restaurants, weather and yearly occasions.
 
 # table of contents 
-1. [concept](https://github.com/AryafAlzaidi/e/wiki/Concept)
-2. [task](https://github.com/AryafAlzaidi/e/wiki/Task)
-3. [reference](https://github.com/AryafAlzaidi/e/wiki/Reference)
-
-@ put your email here
+1. [Create an account](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account)
+2. [Log in](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in)
