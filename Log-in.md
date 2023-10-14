@@ -5,6 +5,10 @@
 ## Log in page
 <p> This is the page that will apear when you go to log in<p>
 
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0424.jpeg" width="400" height="500">
+
+
+
 1. In the field "البريد الالكتروني" type your email. 
 2. In the field "كلمة المرور" type vour Password.
 3. press "تسجيل الدخول" button in order to log into the app.
