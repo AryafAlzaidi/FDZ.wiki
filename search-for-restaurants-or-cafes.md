@@ -5,6 +5,8 @@ As a new user of FDZ app, you can search for a restaurant or cafe that serves wh
 
 ***
 
+<p> This is the page that will appear when you go to search<p>
+
 ![](https://github.com/AryafAlzaidi/FDZ/blob/main/4d710f5e-1d70-4a94-8b81-fcf7119516cd.jpeg)
 
 1. Click the search box to write the type of food or coffee you want, or click the “microphone” icon to search by voice
