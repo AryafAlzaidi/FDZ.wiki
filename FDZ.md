@@ -12,3 +12,4 @@ Introducing our new app **"FDZ"** . The app that uses Natural language processin
 # table of contents 
 1. [Log in](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in)
 2. [Create an account](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account)
+3. [Add Restaurant and Café](https://github.com/AryafAlzaidi/FDZ/wiki/Add-Restaurant-and-Café)
