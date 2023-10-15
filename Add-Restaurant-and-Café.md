@@ -1,4 +1,4 @@
-### How to Add a Restaurant or Café
+# How to Add a Restaurant or Café
 
 **Prerequisites**
 * You must be logged in to the system. If you are not logged in, please [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in) to see how to log in.
