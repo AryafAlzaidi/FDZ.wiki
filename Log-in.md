@@ -14,7 +14,7 @@
 ## Log in page
 <p> This is the page that will appear when you go to log in<p>
 
-<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_04244.jpg" width="400" height="500">
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0454.jpeg" width="400" height="500">
 
 1. In the field "البريد الالكتروني" type your email. 
 2. In the field "كلمة المرور" type vour Password.
