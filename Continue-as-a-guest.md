@@ -1,4 +1,4 @@
-# How to continuing as a guest 
+# How to continue as a guest 
 
 In this page we will explain how to continue as a guest.<p>
 
