@@ -11,6 +11,8 @@ This is the main page
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0457.jpeg" width="400" height="500">
 
+### Steps 
+
 Please follow the numbers in the picture above and read the instructions 👇
 
 1. **Click** the white rectangular to write what you want to search for.
@@ -18,3 +20,5 @@ Please follow the numbers in the picture above and read the instructions 👇
 3. Your favorite restaurants will appear here based on how many times you search for them.
 4. Current weather recommendations will appear here.
 5. Yearly occasions recommendations will appear here
+
+### Example 
