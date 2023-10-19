@@ -11,8 +11,8 @@
 
 ***
 
-## Log in page
-<p> This is the page that will appear when you go to log in<p>
+## First step 
+Enter FDZ app, this is the page that will appear <p>
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0454.jpeg" width="400" height="500">
 
