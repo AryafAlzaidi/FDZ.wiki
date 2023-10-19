@@ -1,5 +1,17 @@
 # Continuing as a guest 
 
-> :warning: **Warning:** If you choose to continue as a guest, Our features such as recommended restaurants and cafes will not be visible to you, the only feature you can do is search a restaurant or cafe. 👇
+To continue as a guest click on the following red box, you will find this page once you open the app.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0424.jpeg" width="400" height="500">
+
+***
+
+> :warning: **Warning:** If you choose to continue as a guest, Our features such as recommended restaurants / cafes and favorites will not be visible to you👇
+
+***
+This is what will appear to guest users.<p>
+The **only** feature you can do is search a restaurant or cafe using written words or your voice. To see how to search  [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Search-for-restaurants-or-cafes)
+
+
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0449.jpeg" width="400" height="500">
+
