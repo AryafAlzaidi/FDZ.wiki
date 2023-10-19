@@ -1,4 +1,4 @@
-# Continuing as a guest 
+# How to continuing as a guest 
 
 You will find this page once you open the app. To continue as a guest click on the following red box.
 
