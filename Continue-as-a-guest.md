@@ -10,7 +10,7 @@ To continue as a guest click on the following blue box.
 
 ***
 
-> :warning: **Warning:** If you choose to continue as a guest, Our features such as recommended restaurants / cafes and your favorites will not be visible to you👇
+> :warning: **Important:** If you choose to continue as a guest, Our features such as recommended restaurants / cafes and your favorites will not be visible to you👇
 
 ***
 ### Second step
