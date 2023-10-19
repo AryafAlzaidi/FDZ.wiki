@@ -6,7 +6,7 @@ You will find this page once you open the app. To continue as a guest click on t
 
 ***
 
-> :warning: **Warning:** If you choose to continue as a guest, Our features such as recommended restaurants / cafes and favorites will not be visible to you👇
+> :warning: **Warning:** If you choose to continue as a guest, Our features such as recommended restaurants / cafes and your favorites will not be visible to you👇
 
 ***
 This is what will appear to guest users.<p>
