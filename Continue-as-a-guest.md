@@ -1,6 +1,6 @@
 # How to continue as a guest 
 
-In this page we will explain how to continue as a guest.<p>
+This page explains how to continue as a guest.<p>
 
 ## First step 
 Enter FDZ app, this is the page that will appear <p>
