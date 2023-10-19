@@ -1,7 +1,7 @@
 # How to search for restaurants or cafes
 As a new user of FDZ app, you can search for a restaurant or cafe that serves what you want.
 
-> :bulb: **Tip:** First you have to log in, for more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in)
+> :bulb: **Tip:** First you must use an option to log in, create account or continue as a guest, for more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Continue-as-a-guest)(https://github.com/AryafAlzaidi/FDZ/wiki/Log-in)
 
 ***
 
