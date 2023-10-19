@@ -13,6 +13,8 @@ In this page we will explain how to search for a restaurant or cafe using writte
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0456.jpeg" width="400" height="500">
 
 
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0455.jpeg " width="400" height="500">
+
 1. Click the search box to write the type of food or coffee you want, or click the “microphone” icon to search by voice
 1. In the field "الاسم”, the name of the restaurant or cafe will be displayed
 1. In the field "الموقع”, the location of the restaurant or cafe will be displayed
