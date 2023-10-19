@@ -10,9 +10,7 @@ In this page we will explain how to search for a restaurant or cafe using writte
 <p> This is the page that will appear when you go to search<p>
 
 
-<img src="
-![](https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0456.jpeg)
-" width="400" height="500">
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0456.jpeg" width="400" height="500">
 
 
 1. Click the search box to write the type of food or coffee you want, or click the “microphone” icon to search by voice
