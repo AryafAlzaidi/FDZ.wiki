@@ -19,10 +19,20 @@ Please follow the numbers in the picture above and read the instructions 👇
 2. **Click**  the microphone icon to search using your voice instead of step 1.
 3. Your favorite restaurants will appear here based on how many times you search for them.
 4. Current weather recommendations will appear here.
-5. Yearly occasions recommendations will appear here
+5. Yearly occasions recommendations will appear here.
 
-### Example 
+***
+
+### Example 1
+
+This user searched for Burger King, Shawarmer and mistro pizza multiple times so it appeared in the favorites section.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0461.jpeg" width="400" height="200">
+
+
+### Example 2 
+
+1. The weather was hot, so weather recommendations displayed ice cream shops.
+2. The user was using the app during eid, so occasions recommendations displayed chocolate shops and cafes.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0462.jpeg" width="400" height="300">
