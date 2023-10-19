@@ -3,12 +3,11 @@
 
 ***
 
-> :bulb: **Tip:** You can skip logging in or creating an account and just continuing as a guest, for more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Continue-as-a-guest)
+> :warning: **Warning:** First you must have an account in FDZ app in order to log in, if you do not have an account [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account) to see how to create an account.
 
 ***
 
-> :warning: **Warning:** First you must have an account in FDZ app in order to log in, if you do not have an account [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account) to see how to create an account.
-
+> :bulb: **Tip:** You can skip logging in or creating an account and just continuing as a guest, for more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Continue-as-a-guest)
 
 ***
 
