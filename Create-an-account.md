@@ -1,6 +1,10 @@
 # How to create an account
 
 In this page we will explain how to create an account.
+If you already made an account skip this step and [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in) to login 
+
+***
+
 
 > :bulb: **Tip:** you can skip creating an account or logging in and just continue as a guest, for more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Continue-as-a-guest)
 
