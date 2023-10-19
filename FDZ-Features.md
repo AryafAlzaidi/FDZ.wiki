@@ -1,6 +1,9 @@
 # FDZ Features
 
 Our FDZ app offers diffrent options for How to use the app, How to Search for restaurants and How to Add Restaurant 👍
+
+***
+
 <p>The following table contains everything you need to know about our app features!<p>
 
 ##  Table of contents 
