@@ -4,7 +4,7 @@ In this page we will explain how to continue as a guest.<p>
 
 You will find this page once you open the app. To continue as a guest click on the following red box.
 
-<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0424.jpeg" width="400" height="500">
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0458.jpeg" width="400" height="500">
 
 ***
 
