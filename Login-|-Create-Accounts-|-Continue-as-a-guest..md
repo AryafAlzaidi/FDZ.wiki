@@ -1,0 +1,10 @@
+# Pick an option 
+Our app offers different ways to use the app, you must pick one of the following options to be able to seach, add restaurants and use our app properly.
+
+***
+
+## Table of contents 
+The following table shows the different ways you can use the app.
+1. [Create an account](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account)
+2. [Log in](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in)
+3. [Continue as a guest ](https://github.com/AryafAlzaidi/FDZ/wiki/Continue-as-a-guest)
