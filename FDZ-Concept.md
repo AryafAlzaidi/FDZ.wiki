@@ -1,4 +1,4 @@
-# FDZ Concept
+# About us
 Our  app’s concept is to make it easier for users to find restaurants and cafes based on their preference and mood.
 
 
