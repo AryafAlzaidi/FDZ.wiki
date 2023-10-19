@@ -11,8 +11,6 @@ Introducing our new app **"FDZ"** . The app that uses Natural language processin
 ## Table of contents 
 The following table contains everything you need to know about our app .
 1. [FDZ Concept](https://github.com/AryafAlzaidi/FDZ/wiki/FDZ-Concept)
-2. [How to Login | Create Account | Continue as a guest](https://github.com/AryafAlzaidi/FDZ/wiki/Login-%7C-Create-Accounts-%7C-Continue-as-a-guest)
-3. [FDZ main page](https://github.com/AryafAlzaidi/FDZ/wiki/FDZ-main-page)
 2. [FDZ Features](https://github.com/AryafAlzaidi/FDZ/wiki/FDZ-Features)
 3. [Additional information](https://github.com/AryafAlzaidi/FDZ/wiki/Additional-information)
 
