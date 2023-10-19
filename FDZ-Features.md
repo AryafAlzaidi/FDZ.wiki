@@ -1,10 +1,10 @@
-# FDZ Features
+# How to use FDZ features
 
 Our FDZ app offers diffrent options for How to use the app, How to Search for restaurants and How to Add Restaurant 👍
 
 ***
 
-<p>The following table contains everything you need to know about our app features and the main page<p>
+<p>The following table contains everything you need to know about our app features and the app’s main page<p>
 
 ##  Table of contents 
 1. [How to Login | Create Account | Continue as a guest](https://github.com/AryafAlzaidi/FDZ/wiki/Login-%7C-Create-Accounts-%7C-Continue-as-a-guest)
