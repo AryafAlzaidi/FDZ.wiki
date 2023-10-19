@@ -2,7 +2,7 @@
 
 In this page we will explain how to create an account.
 
-> :bulb: **Tip:** you can skip logging in or creating an account and just continue as a visitor, for more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in)
+> :bulb: **Tip:** you can skip logging in or creating an account and just continue as a visitor, for more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Continue-as-a-guest)
 
 ***
 
