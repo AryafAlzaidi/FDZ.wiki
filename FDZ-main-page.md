@@ -7,7 +7,7 @@ This page explains the main page and it’s features.
 ***
 ## Main page
 
-This is the main page 
+This is what will appear in the main page 
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0457.jpeg" width="400" height="500">
 
