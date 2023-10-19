@@ -1,5 +1,5 @@
 # How to search for restaurants or cafes
-In this page we will explain how to search for a restaurant or cafe using written or spoken words.
+This page explains how to search for a restaurant or cafe using written or spoken words.
 
 ***
 
