@@ -1,6 +1,6 @@
 # Continuing as a guest 
 
-To continue as a guest click on the following red box, you will find this page once you open the app.
+You will find this page once you open the app. To continue as a guest click on the following red box.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0424.jpeg" width="400" height="500">
 
