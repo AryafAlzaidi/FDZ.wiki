@@ -16,6 +16,10 @@ Enter FDZ app, this is the page that will appear <p>
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0454.jpeg" width="400" height="500">
 
+### Second step 
+
+Please follow the numbers in the picture above and read the instructions 👇
+
 1. In the field "البريد الالكتروني" type your email. 
 2. In the field "كلمة المرور" type vour Password.
 3. press "تسجيل الدخول" button in order to log into the app.
