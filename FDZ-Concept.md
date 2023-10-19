@@ -2,12 +2,15 @@
 Our  app’s main idea is to make it easier for users to find restaurants and cafes based on their preference and mood 😊
 
 
-<p>FDZ is a software that can analyze the written and spoken Arabic language to find a restaurant or café based on the user’s desire. 
+<p>FDZ is a software that can analyze the written and spoken Arabic language to find a restaurant or café, It can provides suggestions based on the user’s favorite restaurants, The current weather and The yearly occasions such as eid ! .
 
+***
+## How does the app works
+The app can analyze the written and spoken Arabic language using tools such as **Natural Language Processing (NLP)** and **Machine Learning (ML)** <p>
 
+***
 
-<p> It can provides suggestions based on the user’s favorite restaurants, The current weather and The yearly occasions such as eid ! .
+If you don’t know what those tools are don’t worry, We will explain them 👇<p>
 
-<p> The app can analyze the written and spoken Arabic language using tools such as Natural Language Processing (NLP) and Machine Learning (ML), And if you don’t know what those tools are we will explain them!
-<p> Natural Language Processing (NLP):
-<p> Machine Learning (ML):
+**Natural Language Processing (NLP):** Teaching computers to understand and interact with human language <p> 
+**Machine Learning (ML):** Training computers to learn and make predictions from data <p>
