@@ -1,6 +1,8 @@
 # How to log in to FDZ:
 <p> In this page we will explain how to log in into your existing account.<p>
 
+***
+
 > :bulb: **Tip:** You can skip logging in or creating an account and just continuing as a guest, for more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Continue-as-a-guest)
 
 ***
