@@ -1,6 +1,8 @@
 # Pick an option 
 Our app offers different ways to use the app, you must pick one of the following options to be able to seach, add restaurants and use our app properly.
 
+> :bulb: **Tip:** We advise you to pick create an account option for a better experience, it will allow our recommendations to be more accurate to your liking !
+
 ***
 
 ## Table of contents 
