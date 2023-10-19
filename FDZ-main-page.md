@@ -22,3 +22,7 @@ Please follow the numbers in the picture above and read the instructions 👇
 5. Yearly occasions recommendations will appear here
 
 ### Example 
+
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0461.jpeg" width="400" height="200">
+
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0462.jpeg" width="400" height="300">
