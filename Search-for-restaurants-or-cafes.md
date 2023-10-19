@@ -9,7 +9,11 @@ In this page we will explain how to search for a restaurant or cafe using writte
 
 <p> This is the page that will appear when you go to search<p>
 
-![](https://github.com/AryafAlzaidi/FDZ/blob/main/4d710f5e-1d70-4a94-8b81-fcf7119516cd.jpeg)
+
+<img src="
+![](https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0456.jpeg)
+" width="400" height="500">
+
 
 1. Click the search box to write the type of food or coffee you want, or click the “microphone” icon to search by voice
 1. In the field "الاسم”, the name of the restaurant or cafe will be displayed
