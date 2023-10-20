@@ -20,7 +20,7 @@ That’s not all ! , Our app provides smart suggestions based on your favorite r
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0465.jpeg" width="350" height="300">
 
 ***
-## How does the app works
+## How does the app work
 Our app can analyze the written and spoken Arabic language using tools such as **Natural Language Processing (NLP)** and **Machine Learning (ML).** <p>
 
 If you do not know what those tools are do not worry, click here to find their definition 📖<p>
@@ -28,3 +28,7 @@ If you do not know what those tools are do not worry, click here to find their d
 Our software learns from your choices, getting better at suggesting places you will love !
 Get ready for the future of dining discovery.<p> 
 Give it a try and enjoy your meal 😋.
+
+***
+
+To get to know us better, [click here to watch the video on YouTube](https://youtu.be/vjViSbhbRqc?si=jNoq9xfMlq5BtMBt).
