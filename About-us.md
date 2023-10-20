@@ -10,6 +10,8 @@ Just search for what ever you are craving and our app will display suggestions w
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0466.jpeg" width="350" height="200">
 
+In this picture a user searched that they crave pizza, the result was a pizza restaurant with it’s details.
+
 ***
 
 
