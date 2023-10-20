@@ -18,8 +18,8 @@ Enter FDZ app, this is the page that will appear <p>
 
 Please follow the numbers in the picture above and read the instructions 👇
 
-2. **Write** your email in the white rectangular.
-3. **Write** your password in the white rectangular.
+1. **Write** your email in the white rectangular.
+2. **Write** your password in the white rectangular.
 3. **Click** the yellow box to complete the log in.
 
 
