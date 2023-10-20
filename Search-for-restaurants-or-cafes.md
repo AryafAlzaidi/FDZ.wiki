@@ -3,7 +3,11 @@ This page explains how to search for a restaurant or cafe using written or spoke
 
 ***
 
-> :warning: **Important note:** First you **must** choose an option to either log in, create account or continue as a guest. For more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/How-to-Login-%7C-Create-Account-%7C-Continue-as-a-guest)
+> :warning: **Important note:** In order for the main / search page to appear you **must** choose one of the following options to use our app 
+* Log in
+* Create an account 
+* Continue as a guest <p>
+For more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/How-to-Login-%7C-Create-Account-%7C-Continue-as-a-guest)
 
 ***
 
