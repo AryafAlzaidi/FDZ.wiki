@@ -11,6 +11,6 @@ Introducing our new app **"FDZ"** . The app that uses Natural language processin
 ## Table of contents 
 The following table contains everything you need to know about our app .
 1. [About us](https://github.com/AryafAlzaidi/FDZ/wiki/About-us)
-2. [FDZ Features](https://github.com/AryafAlzaidi/FDZ/wiki/FDZ-Features)
+2. [Our services](https://github.com/AryafAlzaidi/FDZ/wiki/Our-services)
 3. [Additional information](https://github.com/AryafAlzaidi/FDZ/wiki/Additional-information)
 
