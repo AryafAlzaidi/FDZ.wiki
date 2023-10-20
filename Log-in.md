@@ -18,11 +18,11 @@ Enter FDZ app, this is the page that will appear <p>
 
 Please follow the numbers in the picture above and read the instructions 👇
 
-1. In the field "البريد الالكتروني" type your email. 
-2. In the field "كلمة المرور" type vour Password.
-3. press "تسجيل الدخول" button in order to log into the app.
+2. **Write** your email in the white rectangular.
+3. **Write** your password in the white rectangular.
+3. **Click** the yellow box to complete the log in.
 
 
-If this **main page** appeared after clicking the yellow button 👇 Well done! , You have successfully created an account.
+If this **main page** appeared 👇 after clicking the previous yellow box, Well done! . You have successfully created an account 🎉.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0467.jpeg" width="400" height="500">
