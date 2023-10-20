@@ -14,6 +14,7 @@ This page explains how to search for a restaurant or cafe using written or spoke
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0455.jpeg" width="400" height="500">
 
+# Steps
 Please follow the numbers in the picture above and read the instructions 👇
 
 1. Click the search box to write the type of food or coffee you want
