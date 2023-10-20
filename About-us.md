@@ -1,8 +1,7 @@
 # About us
 
 Introducing **”FDZ”**. a software that can analyze the written and spoken Arabic language to find a restaurant or café that suits your mood.<p>
-
-To learn more about us and our app, check the video at the end of the page for a visual explanation 🎥.
+Please check the video at the end of the page for a visual explanation to learn more about us and our app 🎥.
 
 ***
 
