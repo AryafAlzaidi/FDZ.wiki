@@ -6,7 +6,7 @@ Are you looking for a great restaurant or cafe in the Middle East ? It can be to
 
 
 Introducing **”FDZ”**. a software that can analyze the written and spoken Arabic language to find a restaurant or café that suits your mood. <p> 
-Just search for what ever you are craving and our app will display suggestions and it’s details, such as location and menu. <p>
+Just search for what ever you are craving and our app will display suggestions with it’s details, such as location and menu. <p>
 
 That’s not all ! , Our app provides suggestions based on the user’s favorite restaurants, The current weather and The yearly occasions such as eid 🎉.
 
