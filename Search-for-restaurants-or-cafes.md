@@ -18,7 +18,7 @@ Please follow the numbers in the picture above and read the instructions 👇
 
 1. Click the search box to write the type of food or coffee you want
 1. Click the microphone icon to search by voice
-1. In the field "الاسم”, the name of the restaurant or cafe will be displayed
+1. In the field "الاسم”, the name of the suggested restaurant or cafe will be displayed
 1. In the field "الموقع”, the location of the restaurant or cafe will be displayed
 1. In the field "معلومات اضافية”, the specific location in Google Maps will be displayed
 
