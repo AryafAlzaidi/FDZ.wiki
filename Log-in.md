@@ -22,6 +22,8 @@ Please follow the numbers in the picture above and read the instructions 👇
 2. **Write** your password in the white rectangular.
 3. **Click** the yellow box to complete the log in.
 
+***
+
 
 If this **main page** appeared 👇 after clicking the previous yellow box, Well done! . You have successfully created an account 🎉.
 
