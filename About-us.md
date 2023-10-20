@@ -8,7 +8,7 @@ Please check the video at the end of the page for a visual explanation about us 
 ## FDZ Features
 What FDZ app offers:
 * We offer different search tools, such as search by text or voice.
-* We offer personalized recommendations, based on how many times you searched a restaurant.
+* We offer personalized recommendations, based on how many times you searched a restaurant or cafe.
 * We offer recommendations based on the weather.
 * We offer recommendations based on yearly occasions and holidays.
 
