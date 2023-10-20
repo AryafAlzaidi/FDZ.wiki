@@ -30,6 +30,8 @@ Please follow the numbers in the picture above and read the instructions 👇
 5. Pick your gender “انثى” for female “ذكر” for male.
 6. Press the yellow box to complete creating your account 
 
+***
+
 If this **main page** appeared 👇 Well done! , You have successfully created an account.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0467.jpeg" width="400" height="500">
