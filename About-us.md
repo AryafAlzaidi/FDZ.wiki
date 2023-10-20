@@ -20,7 +20,7 @@ What FDZ app does not offer:
 
 ### Example 1
 
-In the following picture a user searched that they crave pizza, the result was a pizza restaurant with it’s details.
+In the following picture a user searched that they crave pizza, the result was a pizza restaurant with it’s details, such as location.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0466.jpeg" width="350" height="200">
 
