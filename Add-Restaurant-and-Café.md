@@ -4,7 +4,7 @@ This page explains how to add a restaurant or café to the system if you have no
 
 
 > :warning: **Important note:**
-* You **must** be logged in to the system. If you are not logged in, please [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in) to see how to log in.
+* You **must** be logged into the system. If you are not logged in, please [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in) to see how to log in.
 * You **must** have all of the necessary information about the restaurant or café, such as the name, address, and menu.
 
 
