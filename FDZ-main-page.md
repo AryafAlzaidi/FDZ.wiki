@@ -9,7 +9,6 @@ This page explains the main page and it’s features.
 For more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/How-to-Login-%7C-Create-Account-%7C-Continue-as-a-guest)
 
 ***
-## Main page
 
 This is what will appear in the main page 
 
