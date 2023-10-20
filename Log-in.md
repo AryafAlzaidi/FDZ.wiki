@@ -30,4 +30,7 @@ If this **main page** appeared 👇 after clicking the previous yellow box, Well
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0467.jpeg" width="400" height="500">
 
 ***
-Please click here to watch the instructional video on how to log in to the FDZ Application: [Click here](https://youtu.be/j3TgKhE_jjk?si=gFYhQRyBib9qk_vc)
+
+Please click the video to watch how to log in to FDZ: 
+
+[![How to Log in](https://img.youtube.com/vi/j3TgKhE_jjk/0.jpg)](https://youtu.be/j3TgKhE_jjk?si=mbWEZvOVlvhPbVVH)
