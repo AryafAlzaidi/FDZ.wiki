@@ -32,6 +32,6 @@ If this **main page** appeared 👇 after clicking the previous yellow box, Well
 
 ***
 #### Video Guide
-Please click the video to watch how to log in to FDZ: 
+Please click the video to watch how to log into FDZ: 
 
 [![How to Log in](https://img.youtube.com/vi/j3TgKhE_jjk/0.jpg)](https://youtu.be/j3TgKhE_jjk?si=mbWEZvOVlvhPbVVH)
