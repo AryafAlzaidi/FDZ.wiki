@@ -34,4 +34,4 @@ If this **main page** appeared 👇 after clicking the previous yellow box, Well
 #### Video Guide
 Please click the video to watch how to log in into FDZ: 
 
-[![How to Log in](https://img.youtube.com/vi/j3TgKhE_jjk/0.jpg)](https://youtu.be/j3TgKhE_jjk?si=mbWEZvOVlvhPbVVH)
+[![FDZ Application - How to Log in](https://img.youtube.com/vi/oaGt040_7S8/0.jpg)](https://youtu.be/oaGt040_7S8?si=bW4s7Xna0uUsMjTC)
