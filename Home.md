@@ -1,10 +1,10 @@
 # Welcome to FDZ App  
 
-Are you tired of spending hours searching for the perfect place to eat? Well, look no further 😄 .
+Are you tired of spending hours searching for the perfect place to eat? Well, look no further 😄.
 
 ***
 Introducing our new app **"FDZ"** . The app that can analyze the written and spoken Arabic language to recommend you the perfect restaurants and cafes in the Middle East 🌍. Saving you plenty of time and energy ! .
-<p> For more information about us and our app, Click “About us” in the following table 👇 .
+<p> For more information about us and our app, Click “About us” in the following table 👇.
 
 ***
 
