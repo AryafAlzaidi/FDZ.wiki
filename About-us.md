@@ -21,8 +21,8 @@ That’s not all ! , Our app provides smart suggestions based on your favorite r
 ## How does the app works
 Our app can analyze the written and spoken Arabic language using tools such as **Natural Language Processing (NLP)** and **Machine Learning (ML).** <p>
 
-If you don’t know what those tools are don’t worry, click here to find their definition 📖<p>
+If you do not know what those tools are do not worry, click here to find their definition 📖<p>
 
-Our software learns from your choices, getting better at suggesting places you’ll love !
+Our software learns from your choices, getting better at suggesting places you will love !
 Get ready for the future of dining discovery.<p> 
 Give it a try and enjoy your meal 😋.
