@@ -28,3 +28,6 @@ Please follow the numbers in the picture above and read the instructions 👇
 If this **main page** appeared 👇 after clicking the previous yellow box, Well done! . You have successfully created an account 🎉.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0467.jpeg" width="400" height="500">
+
+***
+Please click here to watch the instructional video on how to log in to the FDZ Application: [Click here](https://youtu.be/j3TgKhE_jjk?si=gFYhQRyBib9qk_vc)
