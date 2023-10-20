@@ -23,12 +23,12 @@ Press the blue box to go to create an account page
 
 Please follow the numbers in the picture above and read the instructions 👇
 
-1. Write your name in the white rectangular.
-2. Write your email in the white rectangular.
-3. Write your password in the white rectangular.
-4. Write your password again in the white rectangular 
-5. Pick your gender “انثى” for female “ذكر” for male.
-6. Press the yellow box to complete creating your account 
+1. **Write** your name in the white rectangular.
+2. **Write** your email in the white rectangular.
+3. **Write** your password in the white rectangular.
+4. **Write** your password again in the white rectangular 
+5. **Pick** your gender “انثى” for female “ذكر” for male.
+6. **Click** the yellow box to complete creating your account 
 
 ***
 
