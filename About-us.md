@@ -31,4 +31,6 @@ Give it a try and enjoy your meal 😋.
 
 ***
 
-To get to know us better, [click here to watch the video on YouTube](https://youtu.be/vjViSbhbRqc?si=jNoq9xfMlq5BtMBt).
+To get to know us better, click the video:
+
+[![About us](https://img.youtube.com/vi/vjViSbhbRqc/0.jpg)](https://www.youtube.com/watch?v=vjViSbhbRqc?si=bDHucmj86iUdeyno)
