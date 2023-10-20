@@ -20,8 +20,6 @@ What FDZ app does not offer:
 
 ### Example 1
 
-Just search for what ever you are craving and our app will display suggestions with it’s details, such as location and menu. <p>
-
 In the following picture a user searched that they crave pizza, the result was a pizza restaurant with it’s details.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0466.jpeg" width="350" height="200">
