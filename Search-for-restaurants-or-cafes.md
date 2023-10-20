@@ -29,4 +29,8 @@ Please follow the numbers in the picture above and read the instructions 👇
 
 # Example 
 1. This user searched for Pizza, by written words
+
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/db225718-2bfb-49ef-a7a2-30b642eff889.jpeg" width="400" height="100">
+
 1. After click enter, name, location and location in Google Maps of the suggested restaurant displayed on the screen 
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/5c9c849d-a33b-4ac2-b545-b672f42f18ba.jpeg" width="400" height="200">
