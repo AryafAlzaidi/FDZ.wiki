@@ -3,7 +3,7 @@ This page explains how to search for a restaurant or cafe using written or spoke
 
 ***
 
-> :warning: **Important note:** In order for the main / search page to appear you **must** choose one of the following options to use our app 
+> :warning: **Important note:** In order for the main and search page to appear you **must** choose one of the following options to use our app 
 * Log in
 * Create an account 
 * Continue as a guest <p>
