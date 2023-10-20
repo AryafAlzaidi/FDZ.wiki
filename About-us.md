@@ -10,7 +10,7 @@ Just search for what ever you are craving and our app will display it’s detail
 
 That’s not all ! , Our app provides suggestions based on the user’s favorite restaurants, The current weather and The yearly occasions such as eid 🎉.
 
-Imagine how much time you would save with our app 🥳.
+Just imagine how much time you would save with our app 🥳.
 
 ***
 ## How does the app works
