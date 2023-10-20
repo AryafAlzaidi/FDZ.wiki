@@ -28,3 +28,5 @@ Please follow the numbers in the picture above and read the instructions 👇
 1. In the field "معلومات اضافية”, the specific location in Google Maps will be displayed
 
 # Example 
+1. This user searched for Pizza, by written words
+1. After click enter, name, location and location in Google Maps of the suggested restaurant displayed on the screen 
