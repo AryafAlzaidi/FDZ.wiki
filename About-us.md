@@ -10,6 +10,9 @@ Just search for what ever you are craving and our app will display suggestions w
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0466.jpeg" width="350" height="200">
 
+***
+
+
 That’s not all ! , Our app provides smart suggestions based on your favorite restaurants, the current weather and the yearly occasions and holidays such as Eid 🎉. Just imagine how much time you would save with our app .
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0465.jpeg" width="350" height="300">
