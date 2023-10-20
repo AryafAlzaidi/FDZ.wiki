@@ -21,3 +21,9 @@ Please follow the numbers in the picture above and read the instructions 👇
 1. In the field "البريد الالكتروني" type your email. 
 2. In the field "كلمة المرور" type vour Password.
 3. press "تسجيل الدخول" button in order to log into the app.
+
+***
+
+If this **main page** appeared 👇 Well done! , You have successfully created an account.
+
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0467.jpeg" width="400" height="500">
