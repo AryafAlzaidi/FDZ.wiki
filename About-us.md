@@ -13,10 +13,10 @@ Just imagine how much time you would save with our app 🥳.
 
 ***
 ## How does the app works
-The app can analyze the written and spoken Arabic language using tools such as **Natural Language Processing (NLP)** and **Machine Learning (ML).** <p>
+Our app can analyze the written and spoken Arabic language using tools such as **Natural Language Processing (NLP)** and **Machine Learning (ML).** <p>
 
-If you don’t know what those tools are don’t worry, click here to find their definition <p>
+If you don’t know what those tools are don’t worry, click here to find their definition 📖<p>
 
-Our software learns from your choices getting better at suggesting places you’ll love ! <p>
-Imagine how much time you would save with our app 🥳 .
-Get ready for the future of dining discovery, give it a try and enjoy your meal 😋.
+Our software learns from your choices, getting better at suggesting places you’ll love !
+Get ready for the future of dining discovery<p> 
+Give it a try and enjoy your meal 😋.
