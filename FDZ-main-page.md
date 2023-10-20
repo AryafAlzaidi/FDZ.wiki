@@ -2,7 +2,11 @@
 
 This page explains the main page and it’s features.
 
-> :warning: **Important:** In order for the main page to appear you **must** choose to either log in, create account or continue as a guest.<p> For more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/How-to-Login-%7C-Create-Account-%7C-Continue-as-a-guest)
+> :warning: **Important note:** In order for the main page to appear you **must** choose one of the following options to use our app 
+* Log in
+* Create an account 
+* Continue as a guest <p>
+For more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/How-to-Login-%7C-Create-Account-%7C-Continue-as-a-guest)
 
 ***
 ## Main page
