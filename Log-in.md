@@ -1,7 +1,7 @@
 # How to Log in into FDZ:
 <p> This page explains how to log in into your existing account. <p>
 
-Please check the video at the end of the page for a visual explanation 🎥
+Please check the video at the end of the page for a visual explanation 🎥.
 
 > :warning: **Important note:** First you **must** have an account in FDZ application in order to log in, if you do not have an account [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account) to see how to create one.
 
