@@ -8,7 +8,7 @@ Our FDZ app offers different services and options for creating an account, How t
 
 ##  Services
 
-The following table contains everything you need to know about our app services and the app’s main page<p>
+> The following table contains everything you need to know about our app services and the app’s main page.<p>
 
 | Page name | Page number |
 | ---- | ---- | 
