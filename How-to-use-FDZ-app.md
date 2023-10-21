@@ -1,4 +1,4 @@
-# How to use FDZ services 
+# Getting started with FDZ
 
 Our FDZ app offers different options for creating an account, How to Search for restaurants and How to Add Restaurant 👍
 
