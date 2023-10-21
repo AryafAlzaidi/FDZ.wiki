@@ -1,4 +1,4 @@
-# How does our app work
+# How Does Our App Work
 Our app can analyze the written and spoken Arabic language using tools such as **Natural Language Processing (NLP)** and **Machine Learning (ML).** <p>
 
 `If you do not know what those tools are do not worry, to find their definition` [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Glossary) :book:.
