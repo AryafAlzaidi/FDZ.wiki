@@ -1,4 +1,4 @@
-# How to use FDZ app
+# How to Use FDZ App
 Our app offers different ways to create a profile, you **must** pick one of the following options to be able to navigate the main page, seach and use our app properly.
 
 ***
@@ -7,7 +7,7 @@ Our app offers different ways to create a profile, you **must** pick one of the 
 
 ***
 
-## How to create a profile
+## How to Create a Profile
 The following table shows the different ways you can create a profile 
 
 | Page name | Page number |
