@@ -5,6 +5,6 @@ Our app can analyze the written and spoken Arabic language using tools such as *
 
 ***
 
-Our software learns from your choices, getting better at suggesting places you will love !
-Get ready for the future of dining discovery.<p> 
+Our smart software learns from your choices, getting better at suggesting places you will love ! <p> 
+Get ready for the future of dining discovery.
 Give it a try and enjoy your meal 😋.
