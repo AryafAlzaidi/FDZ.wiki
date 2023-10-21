@@ -1,4 +1,4 @@
-# How to navigate the main page 
+# How to Navigate the Main Page 
 
 This page explains the main page and it’s features.
 
