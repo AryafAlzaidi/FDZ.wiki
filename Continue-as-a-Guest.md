@@ -1,8 +1,8 @@
-# How to continue as a guest 
+# How to Continue as a Guest 
 
 This page explains how to continue as a guest.<p>
 
-## First step 
+## First Step 
 Enter FDZ app, this is the page that will appear <p>
 To continue as a guest click on the following blue box.
 
@@ -13,7 +13,7 @@ To continue as a guest click on the following blue box.
 > :warning: **Important note:** If you choose to continue as a guest, Our features such as recommended restaurants / cafes and your favorites will not be visible to you.
 
 ***
-### Second step
+### Second Step
 This is what will appear to guest users.<p>
 The **only** feature you can use is search a restaurant or cafe using written words or your voice. To see how to search  [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Search-for-restaurants-or-cafes) .
 
