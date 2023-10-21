@@ -1,13 +1,13 @@
 # Getting Started With FDZ
 
-Our FDZ app offers different services and options for creating an account, How to Search for restaurants and How to Add Restaurant 👍
+Our FDZ application offers different services and options for creating an account, How to Search for restaurants and How to Add Restaurant 👍
 
 ***
 
 
 ##  Services
 
-> The following table contains everything you need to know about our app services and the app’s main page.<p>
+> The following table contains everything you need to know about our application services and the application’s main page.<p>
 
 | Page name | Page number |
 | ---- | ---- | 
