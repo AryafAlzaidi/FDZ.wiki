@@ -12,6 +12,6 @@ The following table shows the different ways you can create a profile
 
 | Page name | Page number |
 | ---- | ---- |
-| [Create an account](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account) | |
+| [Create an Account](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account) | |
 | [Log in](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in) | |
-| [Continue as a guest ](https://github.com/AryafAlzaidi/FDZ/wiki/Continue-as-a-guest) | |
+| [Continue as a Guest ](https://github.com/AryafAlzaidi/FDZ/wiki/Continue-as-a-guest) | |
