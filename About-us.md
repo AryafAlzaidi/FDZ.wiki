@@ -25,7 +25,7 @@ In the following picture a user searched that they crave pizza, the result was a
 
 
 ***
-#### Example 2
+### Example 2
 In the following picture:
 * the user searched for Burger King, Shawarmer and mistro pizza multiple times so it appeared in the favorites section.
 * The weather was hot, so weather recommendations displayed ice cream shops.
