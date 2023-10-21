@@ -8,10 +8,8 @@ Our app offers different ways to create a profile, you **must** pick one of the 
 ***
 
 ## How to Create a Profile
-The following table shows the different ways you can create a profile 
+Please pick your preferred way to create a profile.
 
-| Page name | Page number |
-| ---- | ---- |
-| [Create an Account](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account) | |
-| [Log in](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in) | |
-| [Continue as a Guest ](https://github.com/AryafAlzaidi/FDZ/wiki/Continue-as-a-guest) | |
+* [Create an Account](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account)
+* [Log in](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in)
+* [Continue as a Guest ](https://github.com/AryafAlzaidi/FDZ/wiki/Continue-as-a-guest)
