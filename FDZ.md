@@ -13,7 +13,7 @@ Introducing our new app **"FDZ"** . The app that analyzes the written and spoken
 
 | Page name | Page number |
 | ---- | ---- |
-| [About us](https://github.com/AryafAlzaidi/FDZ/wiki/About-us) | 2 |
-| [Our services](https://github.com/AryafAlzaidi/FDZ/wiki/Our-services) | 4 |
-|[How does the app work](https://github.com/AryafAlzaidi/FDZ/wiki/How-does-FDZ-work)||1|
-| [Additional information](https://github.com/AryafAlzaidi/FDZ/wiki/Additional-information) | 5 |
+| [About Us](https://github.com/AryafAlzaidi/FDZ/wiki/About-us) | 2 |
+| [Our Services](https://github.com/AryafAlzaidi/FDZ/wiki/Our-services) | 4 |
+| [How Does FDZ Work](https://github.com/AryafAlzaidi/FDZ/wiki/How-does-FDZ-work) | 1 |
+| [Additional Information](https://github.com/AryafAlzaidi/FDZ/wiki/Additional-information) | 5 |
