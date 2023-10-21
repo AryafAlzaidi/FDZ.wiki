@@ -11,7 +11,7 @@ This page explains how to add a restaurant or café to the system if you have no
 ## Steps
 1. Fill in the restaurant or café information.
 2. Click **Check** to see if the restaurant or café already exists.
-3. If the restaurant or café does not exist, click **Save** to add it to the database.
+3. Click **Save** if the restaurant or café does not exist to add it to the database.
 > :warning: An error message will be displayed if the restaurant or café already exists.
 
 ### Example 
