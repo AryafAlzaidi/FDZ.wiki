@@ -8,7 +8,7 @@ For more information about our app, Click **“About us”** in the following ta
 
 ***
 
-## Table of contents 
+## FDZ 🍽️
 
 | Page name | Page number |
 | ---- | ---- |
