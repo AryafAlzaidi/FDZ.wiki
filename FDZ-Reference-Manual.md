@@ -6,7 +6,7 @@
 
 ***
 
-## Interace Elements
+## Interface Elements
 
 ***
 
