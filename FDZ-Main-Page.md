@@ -10,11 +10,11 @@ This page explains the main page and it’s features.
 
 ***
 
-This is what will appear in the main page 
+This is what will appear in the main page.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0457.jpeg" width="400" height="500">
 
-### Steps 
+## Steps 
 
 Please follow the numbers in the picture above and read the instructions 👇
 
@@ -33,7 +33,7 @@ This user searched for Burger King, Shawarmer and mistro pizza multiple times so
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0461.jpeg" width="400" height="200">
 
 
-### Example 2 
+#### Example 2 
 
 1. The weather was hot, so weather recommendations displayed ice cream shops.
 2. The user was using the application during Eid, so occasions recommendations displayed chocolate shops and cafes.
