@@ -4,23 +4,22 @@ This page explains how to add a restaurant or café to the system if you have no
 
 
 > :warning: **Important note:**
-* You **must** be logged into the system. If you are not logged in, please [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in) to see how to log in.
+* You **must** be logged into the system. Please [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in) to see how to log in.
 * You **must** have all of the necessary information about the restaurant or café, such as the name, address, and menu.
 
 
 ## Steps
 1. Fill in the restaurant or café information.
 2. Click **Check** to see if the restaurant or café already exists.
-3. If the restaurant or café does not exist, click **Save** to add it to the database.
-4. If the restaurant or café already exists, an error message will be displayed.
+3. Click **Save** to add the restaurant or café to the database if it does not exist.
+> :warning: An error message will be displayed if the restaurant or café already exists.
 
 ### Example 
 
-To add the restaurant "دومينوز بيتزا" to the system, you would follow these steps:
+Follow these steps to add the restaurant "دومينوز بيتزا" to FDZ system:
 
-1. In the **Restaurant Name** field, enter "دومينوز بيتزا".
-2. In the **Address** field, enter "التحلية، جدة".
-3. In the **Menu** field, enter "بيتزا، أطباق جانبية، حلويات…”.
+1. Enter "دومينوز بيتزا" in the **Restaurant Name** field.
+2. Enter "التحلية، جدة" in the **Address** field.
+3. Enter "بيتزا، أطباق جانبية، حلويات” in the **Menu** field.
 4. Click the **Check** button.
-5. Since "دومينوز بيتزا" does not exist in the system, click the **Save** button.
-6. A message will appear that says "The restaurant or café has been added successfully."
+5. Click the **Save** button since "دومينوز بيتزا" does not exist in the system.
