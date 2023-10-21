@@ -8,7 +8,7 @@ For more information about our app, Click **“About us”** in the following ta
 
 ***
 
-## FDZ :plate_with_cutlery:
+## FDZ 🍽️
 The following table has everything you need to know about our app.
 | Page name | Page number |
 | ---- | ---- |
