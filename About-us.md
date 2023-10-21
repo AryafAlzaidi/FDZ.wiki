@@ -35,6 +35,6 @@ In the following picture:
 
 ***
 #### Video explanation
-To get to know us better, click the following video:
+Click the video below to learn more about us:
 
 [![About us](https://img.youtube.com/vi/vjViSbhbRqc/0.jpg)](https://www.youtube.com/watch?v=vjViSbhbRqc?si=bDHucmj86iUdeyno)
