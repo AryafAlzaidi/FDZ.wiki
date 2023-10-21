@@ -1,1 +1,1 @@
-Welcome to the FDZ wiki!
+[FDZ](https://github.com/AryafAlzaidi/FDZ/wiki/FDZ)
