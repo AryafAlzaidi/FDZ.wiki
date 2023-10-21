@@ -8,7 +8,7 @@ Introducing our new app **"FDZ"** . The app that analyzes the written and spoken
 
 ***
 
-## FDZ 🍽️
+## [FDZ](https://github.com/AryafAlzaidi/FDZ/wiki/FDZ) 🍽️
  The following table contains everything you need to know about our app.
 
 | Page name | Page number |
