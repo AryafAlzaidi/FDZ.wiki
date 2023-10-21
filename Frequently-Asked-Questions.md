@@ -13,4 +13,4 @@ The following is the frequently asked questions we get about our app:
 
 * **Is there a fee for the service?** No, it is all free 
 
-* **What are the geographical regions covered by FDZ?** All regions of the Middle East.
+* **What are the geographical regions covered by FDZ?** FDZ cover All regions of the Middle East.
