@@ -4,9 +4,12 @@ Our FDZ app offers different services and options for creating an account, How t
 
 ***
 
-<p>The following table contains everything you need to know about our app services and the app’s main page<p>
+
 
 ##  Services
+
+The following table contains everything you need to know about our app services and the app’s main page<p>
+
 | Page name | Page number |
 | ---- | ---- | 
 | [How to Login , Create Account , Continue as a guest](https://github.com/AryafAlzaidi/FDZ/wiki/How-to-Login-%7C-Create-Account-%7C-Continue-as-a-guest) | 1 |
