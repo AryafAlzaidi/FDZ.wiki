@@ -1,14 +1,14 @@
 # Welcome to FDZ App  
 
-Are you tired of spending hours searching for the perfect place to eat? Well, look no further 😄.
+Are you tired of spending hours searching for the perfect place to eat? Well, look no further :smile:.
 
 ***
-Introducing our new app **"FDZ"** . The app that analyzes the written and spoken Arabic language to recommend you the perfect restaurants and cafes in the Middle East 🌍. Saving you plenty of time and energy ! . <p>
-For more information about our app, Click **“About us”** in the following table 👇.
+Introducing our new app **"FDZ"** . The app that analyzes the written and spoken Arabic language to recommend you the perfect restaurants and cafes in the Middle East :earth_asia:. Saving you plenty of time and energy ! . <p>
+For more information about our app, Click **“About us”** in the following table :point_down:.
 
 ***
 
-## FDZ 🍽️
+## FDZ :plate_with_cutlery:
 
 | Page name | Page number |
 | ---- | ---- |
