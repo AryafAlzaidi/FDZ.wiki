@@ -2,7 +2,7 @@
 
 This page explains the main page and it’s features.
 
-> :warning: **Important note:** In order for the main page to appear you **must** choose one of the following options to use our app 
+> :warning: **Important note:** In order for the main page to appear you **must** choose one of the following options to use our application 
 * Log in
 * Create an account 
 * Continue as a guest <p>
@@ -36,6 +36,6 @@ This user searched for Burger King, Shawarmer and mistro pizza multiple times so
 ### Example 2 
 
 1. The weather was hot, so weather recommendations displayed ice cream shops.
-2. The user was using the app during eid, so occasions recommendations displayed chocolate shops and cafes.
+2. The user was using the application during Eid, so occasions recommendations displayed chocolate shops and cafes.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0462.jpeg" width="400" height="300">
