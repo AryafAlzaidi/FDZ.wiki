@@ -7,7 +7,7 @@ This page explains how to search for a restaurant or café using written or spok
 * Log in
 * Create an account 
 * Continue as a guest <p>
-For more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/How-to-Login-%7C-Create-Account-%7C-Continue-as-a-guest)
+For more details [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Create-a-Profile)
 
 ***
 ## First step
