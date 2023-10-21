@@ -40,3 +40,6 @@ If this **main page** appeared 👇 after clicking the previous yellow box, Well
 
 #### Create account infographic 
 
+<img src="https://github.com/AryafAlzaidi/FDZ/blob/main/3da52a93-38f9-494a-b1b7-dbfca5744ef6.jpeg" width="400" height="300">
+
+
