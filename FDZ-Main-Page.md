@@ -16,7 +16,7 @@ This is what will appear in the main page.
 
 ## Steps 
 
-Please follow the numbers in the picture above and read the instructions 👇
+Please follow the numbers in the picture above and read the instructions 👇.
 
 1. **Click** the white rectangular to write what you want to search for.
 2. **Click**  the microphone icon to search using your voice instead of step 1.
