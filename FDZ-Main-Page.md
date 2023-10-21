@@ -9,12 +9,12 @@ This page explains the main page and it’s features.
 [Click here](https://github.com/AryafAlzaidi/FDZ/wiki/Create-a-profile) for more details 
 
 ***
-## First step
+## First Step
 Enter FDZ application, this is the page that will appear.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0457.jpeg" width="400" height="500">
 
-### Second step
+### Second Step
 
 Please follow the numbers in the picture above and read the instructions 👇.
 
