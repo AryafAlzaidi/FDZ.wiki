@@ -1,5 +1,4 @@
-# FDZ :plate_with_cutlery:
-
+# [FDZ](https://github.com/AryafAlzaidi/FDZ/wiki/FDZ)
 | Page name | Page number |
 | ---- | ---- |
 | [About us](https://github.com/AryafAlzaidi/FDZ/wiki/About-us) | 2 |
