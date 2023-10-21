@@ -19,14 +19,14 @@ Enter FDZ application, this is the page that will appear <p>
 
 Please follow the numbers in the picture above and read the instructions 👇
 
-1. **Write** your email in the white rectangular.
-2. **Write** your password in the white rectangular.
+1. **Write** your email in the field “البريد الالكتروني”.
+2. **Write** your password in the field “كلمة المرور”.
 3. **Click** the yellow box to complete the log in.
 
 ***
 
 
-If this **main page** appeared 👇 after clicking the previous yellow box, Well done! . You have successfully logged into your account 🎉.
+If this **main page** appeared 👇 after clicking the previous yellow box, Well done! You have successfully logged into your account 🎉.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0467.jpeg" width="400" height="500">
 
