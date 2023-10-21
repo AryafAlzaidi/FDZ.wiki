@@ -41,4 +41,5 @@ This user searched that they crave pizza, by written words.
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/db225718-2bfb-49ef-a7a2-30b642eff889.jpeg" width="400" height="100">
 
 After click enter, the name, location and location in Google Maps of the suggested restaurant displayed on the screen 
+
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/5c9c849d-a33b-4ac2-b545-b672f42f18ba.jpeg" width="400" height="200">
