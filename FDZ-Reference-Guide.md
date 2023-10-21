@@ -10,7 +10,13 @@
 
 ***
 
-## Definition of Terms
+## Definition of Terms :book:
+The following table shows difficult words and their definition:
+| Word | Definition |
+| ---- | ---- |
+| FDZ | Food Drink Zone.|
+| Natural language processing | A field of technology that focuses on enabling computers to understand and interact with human language in a way that is both meaningful and useful. |
+| Machine learning | A type of technology that allows computers to learn from data and make decisions without specific instructions. |
 
 ***
 
