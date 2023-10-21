@@ -9,9 +9,10 @@ For more information about our app, Click **“About us”** in the following ta
 ***
 
 ## FDZ :plate_with_cutlery:
-
+The following table has everything you need to know about our app.
 | Page name | Page number |
 | ---- | ---- |
 | [About us](https://github.com/AryafAlzaidi/FDZ/wiki/About-us) | 2 |
 | [Our services](https://github.com/AryafAlzaidi/FDZ/wiki/Our-services) | 4 |
+|[How does the app work](https://github.com/AryafAlzaidi/FDZ/wiki/How-does-FDZ-work)||1|
 | [Additional information](https://github.com/AryafAlzaidi/FDZ/wiki/Additional-information) | 5 |
