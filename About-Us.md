@@ -1,4 +1,4 @@
-# About us
+# About Us
 
 Introducing **”FDZ”**. a software that can analyze the written and spoken Arabic language to find a restaurant or café that suits your mood.<p>
 > Please check the video at the end of the page for a visual explanation about us and our app 🎥.
@@ -34,7 +34,7 @@ In the following picture:
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0465.jpeg" width="350" height="300">
 
 ***
-#### Video explanation
+#### Video Explanation
 Click the video below to learn more about us:
 
 [![About us](https://img.youtube.com/vi/vjViSbhbRqc/0.jpg)](https://www.youtube.com/watch?v=vjViSbhbRqc?si=bDHucmj86iUdeyno)
