@@ -8,6 +8,8 @@
 
 ## Interface Elements
 
+![](https://github.com/AryafAlzaidi/FDZ/blob/main/7BFDE24B-7404-420C-9D26-FD8E48B2DA83.png)
+
 ***
 
 ## Definition of Terms :book:
