@@ -3,7 +3,7 @@
 This page explains how to continue as a guest.<p>
 
 ## First Step 
-Enter FDZ application, this is the page that will appear <p>
+Enter FDZ application, this is the page that will appear. <p>
 To continue as a guest click on the following blue box.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0458.jpeg" width="400" height="500">
