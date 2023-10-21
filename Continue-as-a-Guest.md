@@ -15,7 +15,7 @@ To continue as a guest click on the following blue box.
 ***
 ### Second Step
 This is what will appear to guest users.<p>
-The **only** feature you can use is search a restaurant or cafe using written words or your voice. To see how to search  [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Search-for-restaurants-or-cafes) .
+The **only** feature you can use is search a restaurant or cafe using written words or your voice. To see how to search  [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Search-for-Restaurants-or-Cafés) .
 
 You can press any yellow box to go create an account 👇 , [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Create-an-account)  to see how create an account page looks like .
 
