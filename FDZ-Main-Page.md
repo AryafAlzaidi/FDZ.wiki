@@ -14,7 +14,7 @@ Enter FDZ application, this is the page that will appear.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0457.jpeg" width="400" height="500">
 
-## Second step
+### Second step
 
 Please follow the numbers in the picture above and read the instructions 👇.
 
@@ -26,14 +26,14 @@ Please follow the numbers in the picture above and read the instructions 👇.
 
 ***
 
-### Example 1
+#### Example 1
 
 This user searched for Burger King, Shawarmer and mistro pizza multiple times so it appeared in the favorites section.
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0461.jpeg" width="400" height="200">
 
 
-#### Example 2 
+##### Example 2 
 
 1. The weather was hot, so weather recommendations displayed ice cream shops.
 2. The user was using the application during Eid, so occasions recommendations displayed chocolate shops and cafes.
