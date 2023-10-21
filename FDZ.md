@@ -4,7 +4,7 @@ Are you tired of spending hours searching for the perfect place to eat? Well, lo
 
 ***
 Introducing our new application **"FDZ"** . The application that analyzes the written and spoken Arabic language to recommend you the perfect restaurants and cafes in the Middle East :earth_asia:. Saving you plenty of time and energy ! . <p>
-> For more information about our application, Click **“About us”** in the following table :point_down:.
+> For more information about our application, Click **“About Us”** in the following table :point_down:.
 
 ***
 
