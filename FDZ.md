@@ -4,12 +4,13 @@ Are you tired of spending hours searching for the perfect place to eat? Well, lo
 
 ***
 Introducing our new app **"FDZ"** . The app that analyzes the written and spoken Arabic language to recommend you the perfect restaurants and cafes in the Middle East :earth_asia:. Saving you plenty of time and energy ! . <p>
-For more information about our app, Click **“About us”** in the following table :point_down:.
+> For more information about our app, Click **“About us”** in the following table :point_down:.
 
 ***
 
 ## FDZ 🍽️
-The following table has everything you need to know about our app.
+ The following table has everything you need to know about our app.
+
 | Page name | Page number |
 | ---- | ---- |
 | [About us](https://github.com/AryafAlzaidi/FDZ/wiki/About-us) | 2 |
