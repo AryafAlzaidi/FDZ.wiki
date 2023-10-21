@@ -1,5 +1,5 @@
 # How to Use FDZ Application 
-Our app offers different ways to create a profile, you **must** pick one of the following options to be able to navigate the main page, seach and use our app properly.
+Our app offers different ways to create a profile, you **must** pick one of the following options to be able to navigate the main page, seach and use our application properly.
 
 ***
 
