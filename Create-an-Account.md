@@ -1,7 +1,7 @@
 # How to Create an Account
 
 This page explains how to create an account. <p>
-If you already made an account, please skip this step and [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in) to login 
+If you already made an account, please skip this step and [click here](https://github.com/AryafAlzaidi/FDZ/wiki/Log-in) to log in 
 
 ***
 
@@ -10,7 +10,7 @@ If you already made an account, please skip this step and [click here](https://g
 
 ***
 ## First Step 
-Enter FDZ app, this is the page that will appear <p>
+Enter FDZ application, this is the page that will appear <p>
 Press the blue box to go to create an account page
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0453.jpeg" width="400" height="500">
