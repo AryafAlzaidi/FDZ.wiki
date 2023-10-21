@@ -1,4 +1,4 @@
-# How to log in to FDZ:
+# How to Log in into FDZ:
 <p> This page explains how to log in into your existing account. <p>
 Please check the video at the end of the page for a visual explanation 🎥<p>
 
@@ -10,12 +10,12 @@ Please check the video at the end of the page for a visual explanation 🎥<p>
 
 ***
 
-## First step 
+## First Step 
 Enter FDZ app, this is the page that will appear <p>
 
 <img src="https://github.com/AryafAlzaidi/FDZ/blob/main/IMG_0454.jpeg" width="400" height="500">
 
-### Second step 
+### Second Step 
 
 Please follow the numbers in the picture above and read the instructions 👇
 
@@ -32,6 +32,7 @@ If this **main page** appeared 👇 after clicking the previous yellow box, Well
 
 ***
 #### Video Guide
+
 Please click the video to watch how to log in into FDZ: 
 
 [![FDZ Application - How to Log in](https://img.youtube.com/vi/oaGt040_7S8/0.jpg)](https://youtu.be/oaGt040_7S8?si=bW4s7Xna0uUsMjTC)
