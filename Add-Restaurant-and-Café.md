@@ -1,6 +1,6 @@
 # How to Add a Restaurant or Café
 
-This page explains how to add a restaurant or café to the system if you have not found it in our app.
+This page explains how to add a restaurant or café to the system if you have not found it in our application.
 
 
 > :warning: **Important note:**
