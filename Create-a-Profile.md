@@ -1,5 +1,5 @@
 # How to Login | Create Account | Continue as a Guest 
-Our app offers different ways to create a profile, you **must** pick one of the following options to be able to navigate the main page, seach and use our application properly.
+Our app offers different ways to create a profile, you **must** pick one of the following options to be able to navigate the main page, search and use our application properly.
 
 ***
 
